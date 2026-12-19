@@ -1,0 +1,6 @@
+{
+  "appId": "com.ballescape.game",
+  "appName": "Ball Escape",
+  "webDir": "www",
+  "android": { "allowMixedContent": true }
+}
